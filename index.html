@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173f35" />
+  <title>North Island Campervan Itinerary PWA</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">
+        <span>NZ North Island (30 Dec – 13 Jan)</span>
+      </a>
+      <div class="status-pills">
+        <span id="net-pill" class="pill">Online</span>
+        <button id="install-btn" class="btn btn-install hidden" type="button">Install App</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME SCREEN -->
+    <section id="home-screen">
+      <div class="hero">
+        <h1>North Island Campervan Itinerary</h1>
+        <p>15-day road &amp; river trip from Auckland to Wellington via Rotorua, Lake Taupō, Tongariro, Mt Taranaki, and the 3-day Whanganui Journey. Select any day to open its dedicated page.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#/day/1">Start Day 1 (30 Dec) →</a>
+          <button id="cache-all-btn" class="btn btn-light" type="button">Download All Days &amp; Photos for Offline</button>
+          <span id="cache-status" class="pill" style="background:rgba(255,255,255,0.16);color:#fff;">Service worker active</span>
+        </div>
+      </div>
+
+      <div class="notice">
+        <strong>Whanganui Journey Reminder:</strong> Days 11–13 are the 3-day canoe/kayak Great Walk from Whakahoro to Pipiriki. Reserve DOC hut/campsite passes and an outfitter with campervan shuttle/storage in advance.
+      </div>
+
+      <div id="days-grid" class="days-grid"></div>
+
+      <div class="help-box">
+        <strong>How to download &amp; run offline:</strong> Host these files over HTTPS or a local server (e.g., <code>python3 -m http.server</code>) and tap <strong>Install App</strong> (or your browser’s <em>Add to Home Screen</em>), then click <strong>Download All Days &amp; Photos for Offline</strong> once while connected.
+      </div>
+    </section>
+
+    <!-- DEDICATED SINGLE-DAY SCREEN -->
+    <section id="day-screen" class="hidden" aria-live="polite">
+      <div class="page-nav-bar">
+        <a class="btn btn-primary" href="#/">← Home Screen</a>
+        <div class="step-buttons">
+          <button id="prev-day-btn" class="btn btn-light" type="button">← Previous Day</button>
+          <button id="next-day-btn" class="btn btn-light" type="button">Next Day →</button>
+        </div>
+      </div>
+
+      <article id="day-content" class="day-view-card"></article>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
