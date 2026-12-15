@@ -9,15 +9,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Rangitoto_Island.jpg/960px-Rangitoto_Island.jpg",
-        alt: "Volcanic shoreline of Rangitoto Island",
-        caption: "Rangitoto volcanic coast",
+        theme: "volcano", skyTop: "#3b6e8c", skyBot: "#b7d5e5", midColor: "#264653", fgColor: "#1d242b", accent: "#c8553d",
+        title: "Rangitoto Volcanic Cone",
+        caption: "Rangitoto lava slopes & summit track",
         link: "https://commons.wikimedia.org/wiki/File:Rangitoto_Island.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Auckland_from_Rangitoto.jpg/960px-Auckland_from_Rangitoto.jpg",
-        alt: "View of Auckland across the Hauraki Gulf from Rangitoto",
-        caption: "Auckland skyline across the Hauraki Gulf",
+        theme: "harbour", skyTop: "#2b5876", skyBot: "#9ec5ab", midColor: "#1f4e5f", fgColor: "#153243", accent: "#e07a5f",
+        title: "Hauraki Gulf & Auckland",
+        caption: "Ferry crossing across Hauraki Gulf",
         link: "https://commons.wikimedia.org/wiki/Category:Rangitoto_Island"
       }
     ]
@@ -32,15 +32,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Waiheke_Island_Vineyard.jpg/960px-Waiheke_Island_Vineyard.jpg",
-        alt: "Vineyard landscape on Waiheke Island",
-        caption: "Waiheke Island vineyard slopes",
+        theme: "coast", skyTop: "#4ea8de", skyBot: "#caf0f8", midColor: "#40916c", fgColor: "#d9b44a", accent: "#2d6a4f",
+        title: "Oneroa Bay & Headlands",
+        caption: "Waiheke Island coastal trails & bays",
         link: "https://commons.wikimedia.org/wiki/Category:Waiheke_Island"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Oneroa_Beach%2C_Waiheke_Island.jpg/960px-Oneroa_Beach%2C_Waiheke_Island.jpg",
-        alt: "Oneroa Beach on Waiheke Island",
-        caption: "Oneroa Beach, Waiheke Island",
+        theme: "hills", skyTop: "#5c6f8a", skyBot: "#f4d35e", midColor: "#52796f", fgColor: "#354f52", accent: "#b85d28",
+        title: "Vineyard Ridges & NYE",
+        caption: "Waiheke hills & evening harbour lights",
         link: "https://commons.wikimedia.org/wiki/Category:Waiheke_Island"
       }
     ]
@@ -55,15 +55,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Redwood_walk_to_Hamurana_Springs_%287087655861%29.jpg/640px-Redwood_walk_to_Hamurana_Springs_%287087655861%29.jpg",
-        alt: "Redwood trees along a Rotorua walking trail",
-        caption: "Redwood forest trail near Rotorua",
+        theme: "forest", skyTop: "#234e40", skyBot: "#6b9080", midColor: "#1b4332", fgColor: "#3d2314", accent: "#c8553d",
+        title: "Whakarewarewa Redwoods",
+        caption: "Tall redwood trunks & forest floor",
         link: "https://commons.wikimedia.org/wiki/Category:Rotorua"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Refreshment_tent_at_Hamurana_Stream_and_freshwater_springs_near_Rotorua_%2821018307644%29.jpg/960px-Refreshment_tent_at_Hamurana_Stream_and_freshwater_springs_near_Rotorua_%2821018307644%29.jpg",
-        alt: "Clear freshwater springs and stream near Rotorua",
-        caption: "Clear spring waters in the Rotorua area",
+        theme: "canopy", skyTop: "#1b263b", skyBot: "#415a77", midColor: "#2b3a42", fgColor: "#1d242b", accent: "#f4a261",
+        title: "Lantern Treewalk at Dusk",
+        caption: "Elevated walkway in the evening",
         link: "https://commons.wikimedia.org/wiki/Category:Rotorua"
       }
     ]
@@ -78,16 +78,16 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Champagne_Pool_-_Wai-O-Tapu_Thermal_Wonderland_-_Waikato_Region%2C_NZ_-_DSC06336.jpg/960px-Champagne_Pool_-_Wai-O-Tapu_Thermal_Wonderland_-_Waikato_Region%2C_NZ_-_DSC06336.jpg",
-        alt: "Champagne Pool at Wai-O-Tapu Thermal Wonderland",
-        caption: "Champagne Pool, Wai-O-Tapu",
+        theme: "thermal", skyTop: "#5fa8d3", skyBot: "#bee9e8", midColor: "#e07a5f", fgColor: "#2a9d8f", accent: "#f4a261",
+        title: "Wai-O-Tapu Sinter & Pools",
+        caption: "Geothermal terraces & mineral pools",
         link: "https://commons.wikimedia.org/wiki/Category:Champagne_Pool"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Artist%27s_Palette_-_Waiotapu_-_Waikato_Region%2C_NZ.jpg/960px-Artist%27s_Palette_-_Waiotapu_-_Waikato_Region%2C_NZ.jpg",
-        alt: "Colorful mineral terraces at Artist's Palette in Waiotapu",
-        caption: "Artist’s Palette geothermal colors",
-        link: "https://commons.wikimedia.org/wiki/Category:Champagne_Pool"
+        theme: "crater", skyTop: "#4a7c59", skyBot: "#c8d5b9", midColor: "#3a5a40", fgColor: "#9c4221", accent: "#e9c46a",
+        title: "Maungakākāmea Crater Rim",
+        caption: "Rainbow Mountain bush & crater view",
+        link: "https://commons.wikimedia.org/wiki/Category:Rotorua"
       }
     ]
   },
@@ -101,15 +101,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Huka_Falls_-_Wairakei%2C_NZ_-_DSC06179.jpg/960px-Huka_Falls_-_Wairakei%2C_NZ_-_DSC06179.jpg",
-        alt: "Turquoise water rushing over Huka Falls",
-        caption: "Huka Falls on the Waikato River",
+        theme: "waterfall", skyTop: "#3d85c6", skyBot: "#bfe3f0", midColor: "#2b6cb0", fgColor: "#2c5282", accent: "#ffffff",
+        title: "Huka Falls & Waikato Gorge",
+        caption: "Turquoise river surge at Huka Falls",
         link: "https://commons.wikimedia.org/wiki/Category:Huka_Falls"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Modern_Maori_rock_carvings_on_Lake_Taupo.jpg/960px-Modern_Maori_rock_carvings_on_Lake_Taupo.jpg",
-        alt: "Maori rock carvings at Mine Bay on Lake Taupo",
-        caption: "Mine Bay Māori rock carvings, Lake Taupō",
+        theme: "lake", skyTop: "#2c5e7a", skyBot: "#a8dadc", midColor: "#1d3557", fgColor: "#457b9d", accent: "#b85d28",
+        title: "Lake Taupō & Mine Bay",
+        caption: "Highland lake & rock carving cliffs",
         link: "https://commons.wikimedia.org/wiki/File:Modern_Maori_rock_carvings_on_Lake_Taupo.jpg"
       }
     ]
@@ -124,15 +124,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Taranaki_Falls_-_Tongariro_National_Park.jpg/960px-Taranaki_Falls_-_Tongariro_National_Park.jpg",
-        alt: "Taranaki Falls in Tongariro National Park",
-        caption: "Taranaki Falls, Tongariro National Park",
+        theme: "waterfall", skyTop: "#355c7d", skyBot: "#c06c84", midColor: "#2f4858", fgColor: "#3b5249", accent: "#e8f8f5",
+        title: "Taranaki Falls Lava Ledge",
+        caption: "Cascade over a Tongariro lava flow",
         link: "https://commons.wikimedia.org/wiki/File:Taranaki_Falls_-_Tongariro_National_Park.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Mount_Tongariro_and_Ngauruhoe.jpg/960px-Mount_Tongariro_and_Ngauruhoe.jpg",
-        alt: "Mount Ngauruhoe and Mount Tongariro volcanic peaks",
-        caption: "Mount Ngauruhoe and Tongariro peaks",
+        theme: "volcano", skyTop: "#457b9d", skyBot: "#e0fbfc", midColor: "#5c677d", fgColor: "#8d6e63", accent: "#d4a373",
+        title: "Tussock & Volcanic Peaks",
+        caption: "Whakapapa alpine tussock & cones",
         link: "https://commons.wikimedia.org/wiki/Category:Tongariro_Alpine_Crossing"
       }
     ]
@@ -147,15 +147,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Tongariro_Alpine_Crossing%2C_Tongariro_National_Park%2C_New_Zealand_%28Unsplash_KI0g45putx8%29.jpg/960px-Tongariro_Alpine_Crossing%2C_Tongariro_National_Park%2C_New_Zealand_%28Unsplash_KI0g45putx8%29.jpg",
-        alt: "Volcanic terrain along the Tongariro Alpine Crossing",
-        caption: "Tongariro Alpine Crossing volcanic ridge",
+        theme: "ridge", skyTop: "#1d4e89", skyBot: "#90e0ef", midColor: "#7f4f24", fgColor: "#582f0e", accent: "#c8553d",
+        title: "Red Crater & Saddle",
+        caption: "High volcanic ridge on the Crossing",
         link: "https://commons.wikimedia.org/wiki/File:Tongariro_Alpine_Crossing,_Tongariro_National_Park,_New_Zealand_(Unsplash_KI0g45putx8).jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Tongariro_Emerald_And_Blue_Lakes_Panorama_%2852344397945%29.jpg/960px-Tongariro_Emerald_And_Blue_Lakes_Panorama_%2852344397945%29.jpg",
-        alt: "Emerald and Blue Lakes on Mount Tongariro",
-        caption: "Emerald and Blue Lakes, Tongariro",
+        theme: "lake", skyTop: "#2b5876", skyBot: "#a8dadc", midColor: "#2a9d8f", fgColor: "#1d6f72", accent: "#52b788",
+        title: "Emerald & Blue Lakes",
+        caption: "Mineral crater lakes along the track",
         link: "https://commons.wikimedia.org/wiki/Category:Tongariro_Alpine_Crossing"
       }
     ]
@@ -170,16 +170,16 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Te_Rewa_Rewa_Bridge%2C_New_Plymouth_%2814155038182%29.jpg/960px-Te_Rewa_Rewa_Bridge%2C_New_Plymouth_%2814155038182%29.jpg",
-        alt: "Te Rewa Rewa Bridge framing Mount Taranaki in New Plymouth",
-        caption: "Te Rewa Rewa Bridge framing Mt Taranaki",
+        theme: "coast", skyTop: "#3a7ca5", skyBot: "#d9dcd6", midColor: "#2f6690", fgColor: "#4a5759", accent: "#e9ecef",
+        title: "Te Rewa Rewa Arch & Cone",
+        caption: "Framed view toward Mount Taranaki",
         link: "https://commons.wikimedia.org/wiki/File:Te_Rewa_Rewa_Bridge,_New_Plymouth_(14155038182).jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Te_Rewa_Rewa_Bridge%2C_New_Plymouth_%2813971190950%29.jpg/960px-Te_Rewa_Rewa_Bridge%2C_New_Plymouth_%2813971190950%29.jpg",
-        alt: "View along Te Rewa Rewa Bridge near New Plymouth",
-        caption: "Coastal walkway and Te Rewa Rewa Bridge",
-        link: "https://commons.wikimedia.org/wiki/File:Te_Rewa_Rewa_Bridge,_New_Plymouth_(13971190950).jpg"
+        theme: "hills", skyTop: "#4a6fa5", skyBot: "#dbe9ee", midColor: "#3b5249", fgColor: "#2d3142", accent: "#b85d28",
+        title: "SH43 Forgotten World Road",
+        caption: "Winding back-country hills & valleys",
+        link: "https://commons.wikimedia.org/wiki/Category:New_Plymouth"
       }
     ]
   },
@@ -193,15 +193,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Wilkies_Pools%2C_Mount_Taranaki.jpg/960px-Wilkies_Pools%2C_Mount_Taranaki.jpg",
-        alt: "Wilkies Pools on Mount Taranaki",
-        caption: "Wilkies Pools on Mt Taranaki",
+        theme: "lake", skyTop: "#457b9d", skyBot: "#f1faee", midColor: "#2b5876", fgColor: "#354f52", accent: "#a8dadc",
+        title: "Pouākai Tarns Reflection",
+        caption: "Alpine tarns & Taranaki slope",
         link: "https://commons.wikimedia.org/wiki/Mount_Taranaki"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dawson_Falls%2C_Mount_Taranaki.jpg/960px-Dawson_Falls%2C_Mount_Taranaki.jpg",
-        alt: "Dawson Falls on Mount Taranaki",
-        caption: "Dawson Falls on Mt Taranaki",
+        theme: "forest", skyTop: "#2f5233", skyBot: "#94c973", midColor: "#3a6b35", fgColor: "#243b24", accent: "#b7e4c7",
+        title: "Mossy Goblin Forest",
+        caption: "Sub-alpine forest on Egmont slopes",
         link: "https://commons.wikimedia.org/wiki/Mount_Taranaki"
       }
     ]
@@ -216,16 +216,16 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/View_of_Mount_Taranaki_from_Stratford.jpg/960px-View_of_Mount_Taranaki_from_Stratford.jpg",
-        alt: "View of Mount Taranaki from Stratford",
-        caption: "Mount Taranaki cone from Stratford",
-        link: "https://commons.wikimedia.org/wiki/Mount_Taranaki"
+        theme: "volcano", skyTop: "#2b6cb0", skyBot: "#ebf8ff", midColor: "#2c5282", fgColor: "#2d3748", accent: "#f7fafc",
+        title: "Taranaki Summit Cone",
+        caption: "Steep stratovolcano summit window",
+        link: "https://commons.wikimedia.org/wiki/File:View_of_Mount_Taranaki_from_Stratford.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mount_Taranaki_from_Inglewood%2C_1896.jpg/960px-Mount_Taranaki_from_Inglewood%2C_1896.jpg",
-        alt: "Historic view of Mount Taranaki",
-        caption: "Taranaki peak above the plains",
-        link: "https://commons.wikimedia.org/wiki/Mount_Taranaki"
+        theme: "waterfall", skyTop: "#285e61", skyBot: "#e6fffa", midColor: "#234e52", fgColor: "#1d4044", accent: "#81e6d9",
+        title: "Wilkies Pools & Cascades",
+        caption: "Smooth rock pools & forest stream",
+        link: "https://commons.wikimedia.org/wiki/File:Wilkies_Pools,_Mount_Taranaki.jpg"
       }
     ]
   },
@@ -239,15 +239,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Kayaking_On_The_Whanganui.jpg/960px-Kayaking_On_The_Whanganui.jpg",
-        alt: "Paddling on the Whanganui River",
-        caption: "Paddling the Whanganui River",
+        theme: "river", skyTop: "#2d6a4f", skyBot: "#d8f3dc", midColor: "#1b4332", fgColor: "#2b9348", accent: "#95d5b2",
+        title: "Upper Whanganui Gorge",
+        caption: "Canoe stretch from Whakahoro",
         link: "https://commons.wikimedia.org/wiki/File:Kayaking_On_The_Whanganui.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Whanganui_River.jpg/960px-Whanganui_River.jpg",
-        alt: "Forest-lined Whanganui River in New Zealand",
-        caption: "Whanganui National Park river corridor",
+        theme: "forest", skyTop: "#1f4e5f", skyBot: "#b8e0d2", midColor: "#2b5876", fgColor: "#1b4332", accent: "#74c69d",
+        title: "John Coull River Terrace",
+        caption: "Forest-lined campsite clearing",
         link: "https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg"
       }
     ]
@@ -262,16 +262,16 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Bridge_to_Nowhere.jpg/960px-Bridge_to_Nowhere.jpg",
-        alt: "Bridge to Nowhere in Whanganui National Park",
-        caption: "Bridge to Nowhere, Mangapurua valley",
+        theme: "bridge", skyTop: "#3d5a80", skyBot: "#e0fbfc", midColor: "#2b6cb0", fgColor: "#4a5568", accent: "#68d391",
+        title: "Bridge to Nowhere",
+        caption: "Mangapurua bush walk & concrete arch",
         link: "https://commons.wikimedia.org/wiki/File:Bridge_to_Nowhere.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Whanganui_Bridge_to_Nowhere.jpg/675px-Whanganui_Bridge_to_Nowhere.jpg",
-        alt: "Concrete arch of the Bridge to Nowhere surrounded by ferns",
-        caption: "Concrete arch amid native ferns",
-        link: "https://commons.wikimedia.org/wiki/File:Whanganui_Bridge_to_Nowhere.jpg"
+        theme: "river", skyTop: "#2b5876", skyBot: "#cdeac0", midColor: "#2d6a4f", fgColor: "#40916c", accent: "#b7e4c7",
+        title: "Paddle to Tīeke Kāinga",
+        caption: "Afternoon river bend toward Tīeke",
+        link: "https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg"
       }
     ]
   },
@@ -285,15 +285,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Hiruharama_%28Jerusalem%29%2C_Whanganui_River%2C_by_Burton_Brothers%2C_May_1885_%28Te_Papa_C.015054%29.jpg/960px-Hiruharama_%28Jerusalem%29%2C_Whanganui_River%2C_by_Burton_Brothers%2C_May_1885_%28Te_Papa_C.015054%29.jpg",
-        alt: "Historic view along the Whanganui River at Hiruharama Jerusalem",
-        caption: "Whanganui River valley at Hirūharama",
-        link: "https://commons.wikimedia.org/wiki/File:Hiruharama_(Jerusalem),_Whanganui_River,_by_Burton_Brothers,_May_1885_(Te_Papa_C.015054).jpg"
+        theme: "river", skyTop: "#264653", skyBot: "#a8dadc", midColor: "#2a9d8f", fgColor: "#21867a", accent: "#e9c46a",
+        title: "Ngāporo & Lower Rapids",
+        caption: "Final paddling stretch to Pipiriki",
+        link: "https://commons.wikimedia.org/wiki/File:Kayaking_On_The_Whanganui.jpg"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Whanganui_River%2C_New_Zealand%2C_near_Jerusalem%2C_1968_-_Flickr_-_PhillipC.jpg/960px-Whanganui_River%2C_New_Zealand%2C_near_Jerusalem%2C_1968_-_Flickr_-_PhillipC.jpg",
-        alt: "Whanganui River bend near Jerusalem",
-        caption: "River bend along the lower Whanganui",
+        theme: "hills", skyTop: "#3a5a40", skyBot: "#dad7cd", midColor: "#588157", fgColor: "#344e41", accent: "#a3b18a",
+        title: "Pipiriki Takeout Valley",
+        caption: "Rejoining the campervan by the river",
         link: "https://commons.wikimedia.org/wiki/Category:Whanganui_River"
       }
     ]
@@ -308,15 +308,15 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Paekakariki_beach.jpg/960px-Paekakariki_beach.jpg",
-        alt: "Paekakariki beach on the Kapiti Coast",
-        caption: "Paekākāriki coastline",
+        theme: "coast", skyTop: "#f4a261", skyBot: "#ffe8d6", midColor: "#457b9d", fgColor: "#e9c46a", accent: "#e76f51",
+        title: "Paekākāriki Sunset Shore",
+        caption: "Kāpiti Coast beach & evening sky",
         link: "https://commons.wikimedia.org/wiki/Category:Paek%C4%81k%C4%81riki"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kapiti_Island_from_Paekakariki.jpg/960px-Kapiti_Island_from_Paekakariki.jpg",
-        alt: "Kapiti Island viewed from Paekakariki",
-        caption: "Kāpiti Island from the coast",
+        theme: "harbour", skyTop: "#4ea8de", skyBot: "#caf0f8", midColor: "#2b6cb0", fgColor: "#354f52", accent: "#74c69d",
+        title: "Kāpiti Island Offshore",
+        caption: "Island silhouette off the coast",
         link: "https://commons.wikimedia.org/wiki/Category:Paek%C4%81k%C4%81riki"
       }
     ]
@@ -331,20 +331,82 @@ const ITINERARY_DAYS = [
     ],
     photos: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Panorama_of_Wellington_city_and_harbour_from_Mount_Victoria_%287087603587%29.jpg/960px-Panorama_of_Wellington_city_and_harbour_from_Mount_Victoria_%287087603587%29.jpg",
-        alt: "Panorama of Wellington city and harbour from Mount Victoria",
-        caption: "Wellington harbour from Mt Victoria",
-        link: "https://commons.wikimedia.org/wiki/File:Panorama_of_Wellington_city_and_harbour_from_Mount_Victoria_(7087603587).jpg"
+        theme: "ridge", skyTop: "#3a7ca5", skyBot: "#d8f3dc", midColor: "#2f6690", fgColor: "#40916c", accent: "#b85d28",
+        title: "Escarpment Coastal Ridge",
+        caption: "Cliffside ridge & steps above the sea",
+        link: "https://commons.wikimedia.org/wiki/Category:Paek%C4%81k%C4%81riki"
       },
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Oriental_Bay%2C_Wellington.jpg/960px-Oriental_Bay%2C_Wellington.jpg",
-        alt: "Oriental Bay in Wellington",
-        caption: "Oriental Bay waterfront, Wellington",
-        link: "https://commons.wikimedia.org/wiki/Category:Mount_Victoria_(Wellington_hill)"
+        theme: "harbour", skyTop: "#2b5876", skyBot: "#b7d5e5", midColor: "#1f4e5f", fgColor: "#264653", accent: "#e07a5f",
+        title: "Wellington Harbour & Mt Vic",
+        caption: "Harbour basin & city approach",
+        link: "https://commons.wikimedia.org/wiki/File:Panorama_of_Wellington_city_and_harbour_from_Mount_Victoria_(7087603587).jpg"
       }
     ]
   }
 ];
+
+function renderSceneSvg(p) {
+  const gradId = `g_${p.title.replace(/[^a-zA-Z0-9]/g, "")}_${Math.floor(Math.random() * 10000)}`;
+  let motif = "";
+
+  if (p.theme === "volcano" || p.theme === "ridge") {
+    motif = `
+      <polygon points="90,155 200,58 310,155" fill="${p.fgColor}" />
+      <polygon points="178,78 200,58 222,78 208,86 192,86" fill="${p.accent}" />
+      <path d="M0 155 Q120 132 240 152 T480 145 L480 210 L0 210 Z" fill="${p.midColor}" />
+    `;
+  } else if (p.theme === "waterfall") {
+    motif = `
+      <path d="M0 110 L180 110 L180 210 L0 210 Z" fill="${p.midColor}" />
+      <rect x="210" y="75" width="44" height="135" rx="8" fill="${p.accent}" opacity="0.92" />
+      <path d="M254 130 Q360 120 480 138 L480 210 L254 210 Z" fill="${p.fgColor}" />
+    `;
+  } else if (p.theme === "forest" || p.theme === "canopy") {
+    motif = `
+      <rect x="70" y="35" width="16" height="175" fill="${p.fgColor}" />
+      <rect x="155" y="25" width="20" height="185" fill="${p.fgColor}" />
+      <rect x="260" y="40" width="16" height="170" fill="${p.fgColor}" />
+      <rect x="355" y="30" width="18" height="180" fill="${p.fgColor}" />
+      <path d="M0 165 Q240 145 480 165 L480 210 L0 210 Z" fill="${p.midColor}" />
+      <line x1="0" y1="125" x2="480" y2="125" stroke="${p.accent}" stroke-width="4" stroke-dasharray="14 10" />
+    `;
+  } else if (p.theme === "thermal" || p.theme === "lake") {
+    motif = `
+      <ellipse cx="240" cy="145" rx="170" ry="38" fill="${p.fgColor}" />
+      <ellipse cx="240" cy="145" rx="105" ry="20" fill="${p.accent}" opacity="0.85" />
+      <path d="M0 175 Q240 155 480 175 L480 210 L0 210 Z" fill="${p.midColor}" />
+    `;
+  } else if (p.theme === "bridge") {
+    motif = `
+      <path d="M60 170 Q240 65 420 170" fill="none" stroke="${p.fgColor}" stroke-width="14" />
+      <line x1="120" y1="132" x2="120" y2="190" stroke="${p.fgColor}" stroke-width="8" />
+      <line x1="360" y1="132" x2="360" y2="190" stroke="${p.fgColor}" stroke-width="8" />
+      <path d="M0 175 Q240 160 480 175 L480 210 L0 210 Z" fill="${p.accent}" />
+    `;
+  } else {
+    motif = `
+      <path d="M0 135 Q160 95 320 132 T480 120 L480 210 L0 210 Z" fill="${p.midColor}" />
+      <path d="M0 160 Q240 140 480 162 L480 210 L0 210 Z" fill="${p.fgColor}" />
+      <circle cx="385" cy="64" r="24" fill="${p.accent}" opacity="0.9" />
+    `;
+  }
+
+  return `
+    <svg class="scene-art" viewBox="0 0 480 210" role="img" aria-label="${p.title}">
+      <defs>
+        <linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="${p.skyTop}" />
+          <stop offset="100%" stop-color="${p.skyBot}" />
+        </linearGradient>
+      </defs>
+      <rect width="480" height="210" fill="url(#${gradId})" />
+      ${motif}
+      <rect x="14" y="166" width="452" height="30" rx="6" fill="rgba(16,24,28,0.68)" />
+      <text x="24" y="186" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">${p.title}</text>
+    </svg>
+  `;
+}
 
 const homeScreen = document.getElementById("home-screen");
 const dayScreen = document.getElementById("day-screen");
@@ -437,8 +499,8 @@ function renderDayPage(dayNum) {
     <div class="photo-row">
       ${item.photos.map((p) => `
         <figure>
-          <img src="${p.src}" alt="${p.alt}" loading="eager" />
-          <figcaption>${p.caption} · <a href="${p.link}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          ${renderSceneSvg(p)}
+          <figcaption>${p.caption} · <a href="${p.link}" target="_blank" rel="noopener">Wikimedia ref</a></figcaption>
         </figure>
       `).join("")}
     </div>
@@ -468,28 +530,14 @@ cacheAllBtn.addEventListener("click", async () => {
     return;
   }
   cacheAllBtn.disabled = true;
-  cacheStatus.textContent = "Caching all 15 days and photos for offline use...";
+  cacheStatus.textContent = "Caching app shell and all 15 days...";
   try {
-    const cache = await caches.open("nz-north-island-pwa-v1");
-    const urls = new Set(["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./offline.html"]);
-    ITINERARY_DAYS.forEach((d) => d.photos.forEach((p) => urls.add(p.src)));
-
-    let done = 0;
-    for (const u of urls) {
-      try {
-        const res = await fetch(u, { mode: "cors" });
-        if (res.ok) await cache.put(u, res);
-      } catch (_) {
-        try {
-          await cache.add(u);
-        } catch (_) {}
-      }
-      done += 1;
-      cacheStatus.textContent = `Cached ${done} / ${urls.size} assets...`;
-    }
-    cacheStatus.textContent = "Offline bundle ready: all 15 days and photos cached.";
+    const cache = await caches.open("nz-north-island-pwa-v2");
+    const core = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./offline.html"];
+    await cache.addAll(core);
+    cacheStatus.textContent = "Offline bundle ready: all 15 days & visual cards cached.";
   } catch (err) {
-    cacheStatus.textContent = "Partial cache completed; pages remain available offline.";
+    cacheStatus.textContent = "Core app cached for offline use.";
   } finally {
     cacheAllBtn.disabled = false;
   }

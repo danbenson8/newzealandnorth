@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nz-north-island-pwa-v1';
+const CACHE_NAME = 'nz-north-island-pwa-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -31,7 +31,6 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(event.request.url);
 
-  // Cache-first for same-origin app assets and external images so they work offline once loaded
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       if (cachedResponse) {
